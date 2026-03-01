@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise - Alwin Ronic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO SCREEN -->
+<div id="intro">
+    <h1>🎧 Tap To Open Your Surprise 🎁</h1>
+</div>
+
+<!-- WATERMARK -->
+<div class="watermark">HAPPY BIRTHDAY</div>
+
+<!-- FIREWORKS -->
+<canvas id="fireworks"></canvas>
+
+<!-- MAIN CONTENT -->
+<div class="container hidden" id="mainContent">
+
+    <h1 class="heading">
+        It's Your Birthday
+        <span class="name">Alwin Ronic</span> 🎉
+    </h1>
+
+    <!-- GIFT BOX -->
+    <div class="gift-container" id="giftBox">
+        <div class="gift-box">
+            <div class="lid"></div>
+            <div class="ribbon-vertical"></div>
+            <div class="ribbon-horizontal"></div>
+        </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="card hidden" id="card">
+        <div class="card-inner">
+            <div class="card-front">
+                <img src="photo.jpg">
+            </div>
+            <div class="card-back">
+                Happy Birthday 💙<br><br>
+                May success chase you,<br>
+                happiness follow you,<br>
+                and greatness define you ✨
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="popSound">
+    <source src="pop.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
